@@ -1,0 +1,111 @@
+/* BARRE DE NAVIGATION */
+@media (max-width: 767px) {
+    .navbar-nav {
+        text-align: center;
+    }
+
+    .navbar-nav .nav-item {
+        padding: 5px 0;
+    }
+}
+
+/* PARRALAXE */
+@media (max-width: 768px) {
+    .image-fond {
+        height: 70vh;
+        /* Réduit la hauteur sur mobile */
+    }
+
+    .texte-sur-image h1 {
+        font-size: 2rem;
+    }
+
+    .texte-sur-image p {
+        font-size: 1rem;
+    }
+}
+
+/* MOBILE UNIQUEMENT : MON PORTFOLIO */
+@media (max-width: 768px) {
+    .texte-sur-image h1 {
+        opacity: 0;
+        /* Cache le titre avant l'animation */
+        animation: fadeInUp 1s ease-out forwards;
+    }
+}
+
+/* SECTION A PROPOS */
+@media (max-width: 768px) {
+    .text-blue {
+        font-size: 22px;
+        text-align: center;
+    }
+
+    .text-justify {
+        max-width: 100%;
+        text-align: center;
+    }
+
+    .image-container {
+        justify-content: center;
+    }
+
+    .profile-img {
+        max-width: 180px;
+        margin-bottom: 5px;
+        /* Ajoute un espace entre l'image et le texte */
+    }
+
+    .img-align {
+        width: 50px;
+        height: 50px;
+    }
+
+    .cv-preview-container {
+        width: 100%;
+        max-width: 250px;
+        height: auto;
+        position: static;
+        transform: none;
+        margin: 10px auto;
+        display: none;
+    }
+
+    .cv-preview-arrow {
+        display: none;
+    }
+}
+
+
+/* FOOTER */
+@media (max-width: 768px) {
+    .footer-content {
+        flex-direction: column;
+        text-align: center;
+        align-items: center;
+        gap: 15px;
+    }
+
+    .footer-logo {
+        display: flex;
+        justify-content: center;
+        width: 100%;
+    }
+
+    .footer-button {
+        width: auto;
+        padding: 8px 16px;
+        font-size: 14px;
+    }
+
+    .footer-social {
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+    }
+
+    .footer-social img {
+        width: 28px;
+        height: 28px;
+    }
+}

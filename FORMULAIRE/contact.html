@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Page d'accueil</title>
+    <link rel="stylesheet" href="CSS FORM.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+
+
+    <!-- Lien vers le CSS de Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        /* TEXTE KERIANE SABAN PROFIL */
+        .custom-color {
+            color: #ffffff !important;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <!-- Barre de navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark">
+        <div class="logo d-flex align-items-center">
+            <a href="file:///C:/Users/test/Documents/PORTFOLIO1/index.html.html"
+                class="d-flex align-items-center text-decoration-none">
+                <img src="imgs/logokerianesaban4.webp" alt="Logo" width="50">
+                <span class="logo-text text-white ms-2">KÉRIANE SABAN</span>
+            </a>
+        </div>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+            aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item">
+                    <a class="nav-link" href="file:///C:/Users/test/Documents/PORTFOLIO1/index.html.html#about">À
+                        propos</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link"
+                        href="file:///C:/Users/test/Documents/PORTFOLIO1/index.html.html#projects">Projets</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="file:///C:/Users/test/Documents/PORTFOLIO1/index.html.html#myworld">Mon
+                        Monde</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Conteneur principal -->
+    <div class="container mt-5">
+        <div class="row">
+            <!-- Partie Contact : Apparait avant sur mobile -->
+            <div class="col-md-6 order-1 order-md-2">
+                <div class="contact-section shadow-sm p-4">
+                    <h5 class="contact-title">Contactez-moi</h5>
+                    <h3 class="contact-subtitle">POURQUOI?</h3>
+                    <p class="contact-description">
+                        Vous devez me contacter, car si mes travaux ont éveillé votre intérêt, c’est qu’ils résonnent
+                        avec votre univers.
+                        Vos retours, suggestions et idées sont essentiels pour enrichir ce dialogue et ouvrir de
+                        nouvelles perspectives. N’hésitez donc pas !
+                    </p>
+
+                    <!-- Adresse avec icône -->
+                    <p class="Adresse">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <strong>Adresse :</strong><br>
+                        Résidence Anquetil 1, 97139 Abymes, Guadeloupe
+                    </p>
+
+                    <!-- E-mail avec icône -->
+                    <p class="e-mail">
+                        <i class="fas fa-envelope"></i>
+                        <strong>Mail :</strong><br>
+                        sabankeriane42@gmail.com
+                    </p>
+
+                    <!-- Numéro de téléphone avec icône -->
+                    <p class="contact-phone">
+                        <i class="fas fa-phone-alt"></i>
+                        <strong>Numéro de téléphone :</strong><br>
+                        +590 690 91 09 51
+                    </p>
+
+                    <!-- Réseaux sociaux avec icône -->
+                    <p class="social-title">
+                        <i class="fas fa-share-alt"></i>
+                        <strong>Réseaux sociaux :</strong>
+                    </p>
+
+                    <!-- Icônes des réseaux sociaux alignées horizontalement -->
+                    <div class="social-icons">
+                        <a href="https://www.facebook.com/share/1955YL7txp/?mibextid=wwXIfr" target="_blank">
+                            <img src="imgs/pngegg (1).png" alt="Facebook">
+                        </a>
+                        <a href="https://www.instagram.com/keriane_saban.mmi?igsh=MXFxMmNubjhsd2wydQ%3D%3D&utm_source=qr"
+                            target="_blank">
+                            <img src="imgs/icons8-logo-instagram-512.png" alt="Instagram">
+                        </a>
+                        <a href="https://www.linkedin.com/in/k%C3%A9riane-saban-8a141a2ab?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app"
+                            target="_blank">
+                            <img src="imgs/pngegg (2).png" alt="LinkedIn">
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Partie Formulaire : Apparait après sur mobile -->
+            <div class="col-md-6 order-2 order-md-1">
+                <div class="form-container shadow-lg p-4 rounded bg-light">
+                    <h3 class="mb-4 text-center text-brown">FORMULAIRE</h3>
+                    <form action="https://formspree.io/f/xvgkpgpw" method="POST">
+                        <div class="mb-3">
+                            <label for="prenom" class="form-label fw-bold">Prénom</label>
+                            <input type="text" class="form-control rounded-pill" id="prenom" name="prenom" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="name" class="form-label fw-bold">Nom</label>
+                            <input type="text" class="form-control rounded-pill" id="name" name="name" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="email" class="form-label fw-bold">Adresse e-mail</label>
+                            <input type="email" class="form-control rounded-pill" id="email" name="email" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="message" class="form-label fw-bold">Message</label>
+                            <textarea class="form-control rounded" id="message" name="message" rows="4"
+                                required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-brown w-100 fw-bold btn-hover">
+                            Envoyer <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Alertes -->
+    <div class="alert alert-success alert-dismissible fade mt-3" role="alert" id="successAlert">
+        Merci ! Votre message a été envoyé avec succès.
+        <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Fermer"></button>
+    </div>
+
+    <div class="alert alert-danger alert-dismissible fade mt-3" role="alert" id="errorAlert">
+        Désolé ! Un problème est survenu lors de l'envoi de votre message. Veuillez réessayer.
+        <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Fermer"></button>
+    </div>
+
+    <!-- Pied de page -->
+    <footer class="footer">
+        <div class="footer-content">
+            <!-- Texte centré -->
+            <div class="footer-copyright text-center">
+                <p class="copyright-text">@Copyrightsabankerianeportfolio</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>

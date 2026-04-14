@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Page d'accueil</title>
+  <link rel="stylesheet" href="CSS/Styles.css.css">
+  <link rel="stylesheet" href="RESPONSIVE/Responsivess.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400&display=swap" rel="stylesheet">
+
+
+  <!-- Lien vers le CSS de Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    /* TEXTE KERIANE SABAN PROFIL */
+    .custom-color {
+      color: #ffffff !important;
+    }
+  </style>
+
+</head>
+
+<body>
+
+  <div class="wrapper">
+    <!-- Barre de navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark">
+      <div class="logo d-flex align-items-center">
+        <img src="IMAGES/logokerianesaban4.webp" alt="Logo" width="50">
+        <span class="logo-text text-white">KÉRIANE SABAN</span>
+      </div>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+        aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a class="nav-link" href="#about">À propos</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#projects">Projets</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#myworld">My World</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="file:///C:/Users/test/Documents/PORTFOLIO1/FORMULAIRE/contact.html#">Contact</a>
+          </li>
+        </ul>
+      </div>
+    </nav>
+
+
+    <!-- Image de fond avec du texte -->
+    <div class="image-fond d-flex align-items-center justify-content-center text-center">
+      <div class="texte-sur-image">
+        <h1>MON PORTFOLIO.</h1>
+        <p>Bienvenue dans mon univers créatif, où l’élégance rencontre l’excellence. Un simple geste suffit pour y
+          entrer.</p>
+      </div>
+    </div>
+
+
+    <!-- SECTION PRÉSENTATION -->
+    <div class="container mt-5" id="about">
+      <div class="row align-items-center justify-content-center text-center text-md-start">
+        <!-- Image de profil centrée sur mobile -->
+        <div class="col-lg-4 col-md-5 col-sm-12 text-center mb-4 mb-md-0">
+          <img src="IMAGES/key (2).webp" class="img-fluid profile-img" alt="Photo de profil">
+        </div>
+
+        <!-- Texte de présentation -->
+        <div class="col-lg-8 col-md-7 col-sm-12">
+          <h2 class="text-muted custom-color text-md-start">SABAN KÉRIANE</h2>
+          <h3 class="text-blue">Journaliste web</h3>
+          <p class="text-justify">
+            Étudiante à l'université des Antilles, je prépare un
+            Bachelor Universitaire de Technologie en Métiers du Multimédia
+            et de l'Internet à l'IUT de Saint-Claude.
+            J'ai l'ambition de devenir journaliste, alors si vous souhaitez
+            découvrir ma personnalité et mes réalisations, entrez dans mon univers !
+          </p>
+
+          <!-- Icônes des logiciels maîtrisés -->
+          <div class="image-container">
+            <img src="IMAGES/photoshop.webp" alt="Photoshop" class="img-align">
+            <img src="IMAGES/illustrator.webp" alt="Illustrator" class="img-align">
+            <img src="IMAGES/canva-logo-000.webp" alt="Canva" class="img-align">
+            <img src="IMAGES/premiere.webp" alt="Premiere Pro" class="img-align">
+            <img src="IMAGES/after.webp" alt="After Effects" class="img-align">
+          </div>
+
+          <!-- Bouton de téléchargement du CV avec aperçu vidéo -->
+          <div class="cv-container position-relative d-inline-block">
+            <a href="VIDEO/CV 8.MP4" class="btn btn-primary mt-3 cv-button" download="Mon_CV.pdf"
+              onclick="togglePreview()">
+              TÉLÉCHARGER MON CV
+            </a>
+            <!-- Aperçu vidéo avec flèche -->
+            <div class="cv-preview-container">
+              <div class="cv-arrow"></div> <!-- Flèche -->
+              <video class="cv-preview rounded" src="VIDEO/CV 8.MP4" autoplay muted loop></video>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+    <!-- SÉPARATEUR LUXUEUX AVEC COURONNE -->
+    <div class="container my-4">
+      <div class="row align-items-center text-center">
+        <!-- Ligne gauche -->
+        <div class="col-4">
+          <div class="line"></div>
+        </div>
+        <!-- Icône de couronne -->
+        <div class="col-4">
+          <div class="icon">
+            <img src="IMAGES/couronne.webp" alt="Icône de couronne" class="img-fluid">
+          </div>
+        </div>
+        <!-- Ligne droite -->
+        <div class="col-4">
+          <div class="line"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- PROJETS -->
+    <div class="container mt-5" id="projects">
+      <h2 class="text-center text-gold mb-5">Mes Projets.</h2>
+      <div class="row">
+        <div class="col-md-4 column">
+          <div class="column-content">
+            <img src="IMAGES/AIXAM.webp" alt="Image 1" class="img-fluid">
+            <h3 class="column-title">AIXAM</h3>
+            <p class="column-text">L'affiche publicitaire d'AIXAM a été ma première création, mêlant design et
+              communication pour valoriser la marque.</p>
+          </div>
+        </div>
+        <div class="col-md-4 column">
+          <div class="column-content">
+            <img src="IMAGES/blackpink.webp" alt="Image 2" class="img-fluid">
+            <h3 class="column-title">BLACKPINK</h3>
+            <p class="column-text">J'ai créé une affiche pour Blackpink, mettant en avant leur titre avec un design
+              percutant et fidèle à leur univers visuel. </p>
+          </div>
+        </div>
+        <div class="col-md-4 column">
+          <div class="column-content">
+            <img src="IMAGES/AIXAM FOND GRIS SABAN KERIANE1.webp" alt="Image 3" class="img-fluid">
+            <h3 class="column-title">CARS</h3>
+            <p class="column-text">J'ai créé deux versions de l'affiche pour la voiture AIXAM, avec un fond gris neutre
+              pour un rendu épuré et moderne.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- SÉPARATEUR LUXUEUX AVEC COURONNE -->
+    <div class="container my-4">
+      <div class="row align-items-center text-center">
+        <!-- Ligne gauche -->
+        <div class="col-4">
+          <div class="line"></div>
+        </div>
+        <!-- Icône de couronne -->
+        <div class="col-4">
+          <div class="icon">
+            <img src="IMAGES/couronne.webp" alt="Icône de couronne" class="img-fluid">
+          </div>
+        </div>
+        <!-- Ligne droite -->
+        <div class="col-4">
+          <div class="line"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Section My WORLD avec Carousel -->
+    <div class="container-fluid mt-5" id="myworld">
+      <h2 class="text-center text-gold mb-3">Mon Monde</h2>
+      <p class="text-center text-descr mb-5">
+        J'aime beaucoup photographier mon environnement pour conserver des souvenirs et immortaliser des instants
+        précieux de la vie.<br>
+        Alors, je vous partage tout ça !
+      </p>
+      <!-- Version ordinateur : Trois images par slide -->
+      <div id="projectCarousel" class="carousel slide d-none d-md-block" data-bs-ride="carousel">
+        <div class="carousel-inner">
+          <!-- Slide 1 -->
+          <div class="carousel-item active">
+            <div class="row">
+              <div class="col-md-4 mb-4">
+                <div class="photo-card">
+                  <img src="IMAGES/IMG_3931.webp" alt="Projet 1" class="img-fluid rounded">
+                  <div class="overlay">
+                    <h3>VIEUX-HABITANTS</h3>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-4 mb-4">
+                <div class="photo-card">
+                  <img src="IMAGES/MG.webp" alt="Projet 2" class="img-fluid rounded">
+                  <div class="overlay">
+                    <h3>MARIE-GALANTE</h3>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-4 mb-4">
+                <div class="photo-card">
+                  <img src="IMAGES/IMG_3569.webp" alt="Projet 3" class="img-fluid rounded">
+                  <div class="overlay">
+                    <h3>LA SOUFFRIÈRE</h3>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Slide 2 -->
+          <div class="carousel-item">
+            <div class="row">
+              <div class="col-md-4 mb-4">
+                <div class="photo-card">
+                  <img src="IMAGES/IMG_4961.webp" alt="Projet 4" class="img-fluid rounded">
+                  <div class="overlay">
+                    <h3>LES SAINTES</h3>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-4 mb-4">
+                <div class="photo-card">
+                  <img src="IMAGES/IMG_5045.webp" alt="Projet 5" class="img-fluid rounded">
+                  <div class="overlay">
+                    <h3>FORT NAPOLÉON</h3>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-4 mb-4">
+                <div class="photo-card">
+                  <img src="IMAGES/img45.webp" alt="Projet 6" class="img-fluid rounded">
+                  <div class="overlay">
+                    <h3>SAINT-CLAUDE</h3>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Contrôles du Carousel -->
+        <button class="carousel-control-prev" type="button" data-bs-target="#projectCarousel" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Précédent</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#projectCarousel" data-bs-slide="next">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Suivant</span>
+        </button>
+      </div>
+
+      <!-- Version mobile : Une image par slide -->
+      <div id="projectCarouselMobile" class="carousel slide d-md-none mt-4" data-bs-ride="carousel">
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <div class="photo-card-mobile">
+              <img src="IMAGES/IMG_3931.webp" alt="VIEUX-HABITANTS" class="img-fluid rounded w-100">
+              <div class="overlay-mobile">
+                <h3>VIEUX-HABITANTS</h3>
+              </div>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <div class="photo-card-mobile">
+              <img src="IMAGES/MG.webp" alt="MARIE-GALANTE" class="img-fluid rounded w-100">
+              <div class="overlay-mobile">
+                <h3>MARIE-GALANTE</h3>
+              </div>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <div class="photo-card-mobile">
+              <img src="IMAGES/IMG_3569.webp" alt="LA SOUFFRIÈRE" class="img-fluid rounded w-100">
+              <div class="overlay-mobile">
+                <h3>LA SOUFFRIÈRE</h3>
+              </div>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <div class="photo-card-mobile">
+              <img src="IMAGES/IMG_4961.webp" alt="LES SAINTES" class="img-fluid rounded w-100">
+              <div class="overlay-mobile">
+                <h3>LES SAINTES</h3>
+              </div>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <div class="photo-card-mobile">
+              <img src="IMAGES/IMG_5045.webp" alt="FORT NAPOLÉON" class="img-fluid rounded w-100">
+              <div class="overlay-mobile">
+                <h3>FORT NAPOLÉON</h3>
+              </div>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <div class="photo-card-mobile">
+              <img src="IMAGES/img45.webp" alt="SAINT-CLAUDE" class="img-fluid rounded w-100">
+              <div class="overlay-mobile">
+                <h3>SAINT-CLAUDE</h3>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Contrôles du Carousel Mobile -->
+        <button class="carousel-control-prev" type="button" data-bs-target="#projectCarouselMobile"
+          data-bs-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Précédent</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#projectCarouselMobile"
+          data-bs-slide="next">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Suivant</span>
+        </button>
+      </div>
+
+
+      <!-- Bouton centré sous le carousel -->
+      <div class="text-center mt-4">
+        <div class="btn-container">
+          <a href="https://drive.google.com/file/d/1OmYljDacnncC2Uq0WFxsuGNZ2UxXo9jU/view?usp=sharing"
+            class="btn btn-gold" onclick="handleButtonClick(event)">
+            Voir mes photos
+          </a>
+          <!-- Conteneur de prévisualisation -->
+          <div class="btn-preview-container">
+            <img src="IMAGES/IMG_1228.webp" alt="Aperçu des photos" class="btn-preview">
+            <div class="btn-preview-arrow"></div>
+          </div>
+        </div>
+      </div>
+      <!-- Fin de la section My World -->
+    </div> <!-- Fin du container-fluid -->
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="footer-content">
+        <!-- Logo centré en haut -->
+        <div class="footer-logo">
+          <a href="file:///C:/Users/test/Documents/PORTFOLIO1/index.html.html">
+            <img src="IMAGES/logokerianesaban4.webp" alt="Logo" width="75">
+          </a>
+        </div>
+
+        <!-- Bouton Contact centré -->
+        <a href="file:///C:/Users/test/Documents/PORTFOLIO1/FORMULAIRE/contact.html" class="footer-button">CONTACT</a>
+
+        <!-- Icônes des réseaux sociaux en bas -->
+        <div class="footer-social">
+          <a href="https://www.facebook.com/share/1955YL7txp/?mibextid=wwXIfr"><img src="IMAGES/3.webp"
+              alt="Facebook"></a>
+          <a
+            href="https://www.linkedin.com/in/k%C3%A9riane-saban-8a141a2ab?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app"><img
+              src="IMAGES/2.webp" alt="Linkedin"></a>
+          <a href="https://www.instagram.com/keriane_saban.mmi?igsh=MXFxMmNubjhsd2wydQ%3D%3D&utm_source=qr"><img
+              src="IMAGES/1.webp" alt="Instagram"></a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Lien vers le script de Bootstrap -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="JAVASCRIPT/java.js"></script>
+</body>
+
+</html>
